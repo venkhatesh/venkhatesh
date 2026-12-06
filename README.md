@@ -1,47 +1,41 @@
-# 👋 Hey there, I'm Venkhatesh Arunachalam! 🚀
+# Venkhatesh Arunachalam
 
-I’m a Machine Learning & Data Engineer passionate about building real-world AI systems that scale — and make a difference.
+**Software Engineer, ML Systems and Inference Infrastructure**
 
-Right now, I’m working at **Fidari Care** as a Software Engineer – Machine Learning, where I’m helping improve oncology care using large language models. I work on everything from building RAG pipelines with multimodal LLMs to optimizing healthcare data pipelines in Spark and Airflow. When I’m not wrangling EHR data or deploying ML infra, I’m probably tweaking workflows to make our models a little faster, a little smarter, and a lot more useful.
+I build low-latency LLM serving systems, distributed backend pipelines, and production ML infrastructure.
 
----
+M.S. in Data Science, Indiana University Bloomington | Published Author, IEEE ICMLA
 
-## 💼 Work Experience:
-### Software Engineer - Machine Learning, Fidari Care
-- Helping doctors fight cancer — with code, not capes. 🦸‍♂️💻
+## Current Focus
 
-### Research Software Engineer, Kelley School of Business
-- Orchestrated data flows and integrated mental health models while ensuring our system's uptime was better than my coffee breaks. ☕💼
+- **Production ML and Inference Infra (Fidari Care):** Scaling Kubernetes GPU clusters on AWS EKS, inference serving (vLLM, quantization, speculative decoding), multimodal RAG pipelines, and edge model validation.
+- **Open Source and Benchmarking:** Contributing to **Apple MLX** and **SGLang**. Benchmarking continuous batching, TTFT vs. TPOT trade-offs, and KV-cache behavior under load.
+- **Agent and Verification Tooling:** Building deterministic evaluation and execution harnesses (**Anton**, MCP tooling, structured schema validation).
 
-### Software Engineer Intern, Fourkites Inc
-- Streamlined purchase order systems and optimized data pipelines, making our servers happier than a clam at high tide. 🦪🚀
+## Experience
 
-### Software Engineer, Fynd Shopsense Retail Technologies
-- Created supercharged APIs and data pipelines, ensuring our customers got the best deals while bugs were shown the exit door. 🛍️🐞
+| Role | Company | Focus |
+|------|---------|-------|
+| Software Engineer, Machine Learning | Fidari Care | Production LLM inference, RAG pipelines, Kubernetes GPU serving, healthcare data infrastructure |
+| Research Software Engineer | Indiana University Bloomington | Multi-node GPU profiling and benchmarking, high-throughput Kafka/SQL data pipelines |
+| Software Engineering Intern | FourKites Inc. | Containerized gRPC/REST microservices on AWS EKS, Redis distributed caching |
+| Software Engineer | Fynd (Shopsense Retail Technologies) | Go/Python distributed microservices, async Kafka ingestion (10M+ daily events), SQL query optimization |
 
-### Systems Engineer - Data Engineer, Tata Consultancy Services (TCS)
-- Migrated systems to Azure cloud, boosting efficiency and proving that moving digital mountains is easier than moving my furniture. 🚚🏠
+## Technical Stack
 
-### Software Engineer, Vectorised AI Labs (acquired by DataWeave)
-- Built microservices for visual search that worked faster than a double-shot espresso and made me feel like a data superhero. ☕💻🦸‍♂️
+- **Languages:** Python, Go, C++, SQL
+- **ML and Inference:** PyTorch, vLLM, SGLang, MLX, Triton, ONNX, TensorRT, CoreML
+- **Infrastructure and Data:** Kubernetes (AWS EKS), Docker, AWS, Apache Kafka, Redis, PostgreSQL, Prometheus, Grafana, CI/CD
 
-## Research Experience
-**Research Assistant** at Data Science and Artificial Intelligence Lab, Indiana University Bloomington (Where I aimed to make LLAMA-2 not just a tech-savvy therapist, but also everyone’s virtual shoulder to type on! 🦙💬)
+## Honors and Publications
 
-## 🛠 Skills:
-- **Languages & Frameworks:** Python, Kotlin, Go, C++, SQL, JAVA, TensorFlow, Keras...
-- **Tools & Platforms:** Docker, GIT, AWS, MongoDB, Grafana, Prometheus...
-- And many more! (Yes, I know, it's like a techy treasure trove here! 🏴‍☠️)
+- **1st Place (500+ teams):** NVIDIA-Atos-CDAC National AI Hackathon (awarded NVIDIA CEO Edition GPU)
+- **Published Author:** IEEE ICMLA 2021
+- **Fynd Star Award**
+- **TCS On the Spot Individual Award**
 
-## 🏆 Hackathon & Achievements:
-- **Winner** of the AI Hackathon by Nvidia-Atos. (No autographs, please 🤩)
-- **On the Spot Individual Award** 2020 at TATA Consultancy Services (TCS).
-- **SIES GST 2020 Technical Excellence of the Year** Award for Batch 2016-2020.
+## Connect
 
-## 🌐 Connect:
-- [GitHub](https://github.com/venkhatesh)
-- [LinkedIn](https://www.linkedin.com/in/venkhatesh-arunachalam/)
-- 📧 [venkhatesharunachalam@gmail.com](mailto:venkhatesharunachalam@gmail.com)
-- 📞 +1-812-778-5848
-
-Thanks for stopping by!
+- **LinkedIn:** [linkedin.com/in/venkhatesh](https://linkedin.com/in/venkhatesh)
+- **GitHub:** [github.com/venkhatesh](https://github.com/venkhatesh)
+- **Email:** [venkhatesharunachalam@gmail.com](mailto:venkhatesharunachalam@gmail.com)
